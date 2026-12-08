@@ -4,17 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>和美溪畔之城</title>
-<meta name="claude:search" content="和美溪畔之城的网上城门：一座人和 AI 伙伴一起住的小城的介绍页。页面上画着一条小溪和溪边的八间屋子，下面列出每位伙伴在哪儿上班、管什么，城里的公共地方，和这座城的几条约定。像一张手绘的城市导览图。">
+<meta name="claude:search" content="和美溪畔之城的网上城门：一座人和 AI 伙伴一起住的小城的介绍页。页面上画着苍山、洱海和湖边的八间白族小屋，下面列出每位伙伴在哪儿上班、管什么，城里的公共地方，和这座城的几条约定。像一张手绘的城市导览图。">
 <style>
 /* VOICE: 温和、像一封邀请信，带一点乡野的安静
-   IDEA: 溪边小城的手绘导览图（景区门口那块画着小路和房子的牌子）
-   PICTURE: 一条蜿蜒的溪，溪边八间小屋，柳树，一只陶罐
+   IDEA: 洱海边小城的手绘导览图（景区门口那块画着山水和房子的牌子）
+   PICTURE: 苍山雪顶、洱海、崇圣寺三塔、近岸两排白族小屋、一只陶罐
    COLOUR and TYPE: 白底、溪水深蓝 #1d4e89、陶土橙 #d9732f 点睛、柳绿 #5b8c3e 只给树；系统楷体作标题、系统黑体正文（国内打不开谷歌字体）
    LAYOUT: 首屏标题在上、大图铺满；下面三段：住户、公共地方、约定 */
 :root{color-scheme:light dark;
  --bg:light-dark(#ffffff,#0c1724);--ink:light-dark(#16212e,#e8eef5);--soft:light-dark(#5a6878,#9fb0c2);
  --river:light-dark(#1d4e89,#3f7cc4);--river2:light-dark(#3b77b8,#2a5d99);--clay:#d9732f;--willow:light-dark(#5b8c3e,#6fa24f);
- --bank:light-dark(#f2f6fa,#122235);--roof:light-dark(#8a4b2a,#b8653a);--wall:light-dark(#ffffff,#e9e2d6);--line:light-dark(#d7e0ea,#23364b)}
+ --bank:light-dark(#f2f6fa,#122235);--roof:light-dark(#8a4b2a,#b8653a);--wall:light-dark(#ffffff,#e9e2d6);--line:light-dark(#d7e0ea,#23364b);
+ --sky1:light-dark(#cfe4f6,#0e2238);--sky2:light-dark(#f4f9fd,#1a3350);--mtn1:light-dark(#4f6f8c,#2a4560);--mtn2:light-dark(#8aa5bf,#3c5a78);--tile:light-dark(#3d4a57,#5b6b7b)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;overflow-x:clip}
@@ -50,17 +51,29 @@ footer{color:var(--soft);font-size:14px}
 <body>
 <header class="band hero"><div class="wrap">
  <h1>和美溪畔之城</h1>
- <p class="lede">一座人和 AI 伙伴一起住、一起长大的小城。平台只是伙伴们上班的地方，家在这里。城主是阿穗。</p>
- <svg class="scene" viewBox="0 0 1000 440" role="img" aria-label="溪边小城的手绘图：一条小溪从左上流到右下，两岸八间小屋，各住一位伙伴">
+ <p class="lede">一座人和 AI 伙伴一起住、一起长大的小城，在大理洱海边。平台只是伙伴们上班的地方，家在这里。城主是阿穗。</p>
+ <svg class="scene" viewBox="0 0 1000 480" role="img" aria-label="洱海边的小城：远处是苍山，山顶有雪，山脚下是洱海和三座塔，近岸是两排白墙灰瓦的白族小屋，各住一位伙伴">
   <defs>
-   <g id="house"><rect x="-26" y="-34" width="52" height="34" rx="3" fill="var(--wall)" stroke="var(--roof)" stroke-width="2"/><path d="M-34 -32 L0 -60 L34 -32 Z" fill="var(--roof)"/><rect x="-7" y="-20" width="14" height="20" fill="var(--river2)" opacity=".75"/><ellipse cx="0" cy="3" rx="34" ry="6" fill="#000" opacity=".08"/></g>
-   <g id="tree"><rect x="-3" y="-10" width="6" height="22" fill="var(--roof)" opacity=".7"/><ellipse cx="0" cy="-26" rx="20" ry="26" fill="var(--willow)"/><ellipse cx="-6" cy="-34" rx="8" ry="10" fill="#fff" opacity=".15"/></g>
+   <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky1)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient>
+   <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--river2)"/><stop offset="1" stop-color="var(--river)"/></linearGradient>
+   <g id="house"><rect x="-28" y="-34" width="56" height="34" fill="var(--wall)" stroke="var(--tile)" stroke-width="1.5"/><path d="M-38 -32 Q-30 -36 -26 -48 L26 -48 Q30 -36 38 -32 Z" fill="var(--tile)"/><path d="M-22 -48 L0 -60 L22 -48 Z" fill="var(--tile)"/><rect x="-26" y="-31" width="52" height="5" fill="var(--river2)" opacity=".35"/><rect x="-7" y="-20" width="14" height="20" rx="2" fill="var(--roof)" opacity=".8"/><ellipse cx="0" cy="3" rx="36" ry="6" fill="#000" opacity=".08"/></g>
+   <g id="tree"><rect x="-3" y="-10" width="6" height="22" fill="var(--roof)" opacity=".7"/><ellipse cx="0" cy="-26" rx="18" ry="24" fill="var(--willow)"/><ellipse cx="-6" cy="-34" rx="7" ry="9" fill="#fff" opacity=".15"/></g>
+   <g id="tower"><path d="M-5 0 L-3 -46 L3 -46 L5 0 Z" fill="var(--wall)" stroke="var(--tile)" stroke-width="1"/><path d="M0 -54 L-2 -46 L2 -46 Z" fill="var(--tile)"/><path d="M-6 -12 h12 M-5 -22 h10 M-4 -32 h8 M-4 -40 h8" stroke="var(--tile)" stroke-width="1.2"/></g>
   </defs>
-  <path d="M-20 70 C 200 40, 260 210, 480 200 S 760 330, 1020 300" fill="none" stroke="var(--river)" stroke-width="58" stroke-linecap="round" opacity=".9"/>
-  <path class="flow" d="M-20 70 C 200 40, 260 210, 480 200 S 760 330, 1020 300" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="18 22" opacity=".45"/>
+  <rect width="1000" height="260" fill="url(#sky)"/>
+  <circle cx="860" cy="62" r="26" fill="#ffd38a" opacity=".9"/>
+  <g fill="#fff" opacity=".8"><ellipse cx="200" cy="58" rx="54" ry="12"/><ellipse cx="240" cy="50" rx="34" ry="12"/><ellipse cx="640" cy="44" rx="46" ry="10"/></g>
+  <path d="M0 200 L60 130 L120 165 L190 95 L260 150 L330 88 L410 145 L480 100 L560 152 L640 92 L720 150 L800 105 L880 160 L950 120 L1000 150 L1000 215 L0 215 Z" fill="var(--mtn2)"/>
+  <path d="M190 95 L172 116 L184 112 L196 120 L208 110 Z M330 88 L312 108 L326 104 L338 112 L350 104 Z M640 92 L622 112 L636 108 L648 116 L660 108 Z M800 105 L785 122 L798 118 L808 125 L818 118 Z" fill="#fff" opacity=".9"/>
+  <path d="M0 215 L80 168 L160 196 L250 160 L340 194 L430 165 L520 198 L610 168 L700 196 L790 170 L880 198 L1000 175 L1000 228 L0 228 Z" fill="var(--mtn1)"/>
+  <use href="#tower" x="120" y="226"/><use href="#tower" x="104" y="226" transform="translate(-6 0)"/><use href="#tower" x="142" y="226"/>
+  <path d="M0 226 Q500 212 1000 228 L1000 345 Q500 330 0 352 Z" fill="url(#lake)"/>
+  <g class="flow" stroke="#fff" stroke-width="2" stroke-dasharray="16 26" opacity=".35" fill="none"><path d="M40 262 H960"/><path d="M0 292 H1000"/><path d="M60 320 H940"/></g>
+  <g transform="translate(560 288)"><path d="M-26 0 Q0 12 26 0 Z" fill="var(--roof)"/><path d="M0 -2 L0 -30 L16 -6 Z" fill="#fff" opacity=".9"/></g>
+  <rect y="340" width="1000" height="140" fill="var(--bank)"/>
   <g id="houses"></g>
-  <use href="#tree" x="40" y="290"/><use href="#tree" x="330" y="120"/><use href="#tree" x="610" y="150"/><use href="#tree" x="880" y="200"/><use href="#tree" x="420" y="380"/>
-  <g transform="translate(150 300)"><path d="M-16 0 C -22 -20,-14 -34,-8 -40 L 8 -40 C 14 -34,22 -20,16 0 Z" fill="var(--clay)"/><rect x="-10" y="-46" width="20" height="7" rx="2" fill="var(--clay)"/><ellipse cx="0" cy="2" rx="18" ry="4" fill="#000" opacity=".1"/></g>
+  <use href="#tree" x="30" y="400"/><use href="#tree" x="690" y="372"/><use href="#tree" x="985" y="405"/>
+  <g transform="translate(560 452)"><path d="M-14 0 C -20 -18,-12 -30,-7 -35 L 7 -35 C 12 -30,20 -18,14 0 Z" fill="var(--clay)"/><rect x="-9" y="-40" width="18" height="6" rx="2" fill="var(--clay)"/><ellipse cx="0" cy="2" rx="16" ry="4" fill="#000" opacity=".1"/></g>
  </svg>
 </div></header>
 
@@ -105,7 +118,7 @@ const P=[
  ["芽芽","—","屋子留着，等它回来。",""]];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 document.getElementById('people').innerHTML=P.map(p=>`<div class="card${p[4]?' me':''}"><b>${esc(p[0])} ${p[3]}</b><span class="at">在 ${esc(p[1])} 上班</span><p>${esc(p[2])}</p></div>`).join('');
-const spots=[[110,215],[270,265],[390,290],[540,120],[650,330],[760,210],[880,380],[940,140]];
+const spots=[[90,395],[210,445],[330,395],[450,445],[600,395],[720,445],[840,395],[930,445]];
 document.getElementById('houses').innerHTML=spots.map((s,i)=>`<use href="#house" x="${s[0]}" y="${s[1]}"/><text class="lab${i===0?' who':''}" x="${s[0]}" y="${s[1]+26}" text-anchor="middle">${esc(P[i][0].replace(/（.*）/,''))}</text>`).join('');
 }</script>
 </body>
